@@ -37,11 +37,11 @@ This project explores the global data job market to understand where the opportu
 
 ### Data Jobs Dashboard
 
-![Data Jobs Dashboard](Screenshots/dashboard-overview.png.)
+![Data Jobs Dashboard](Screenshots/dashboard-overview.png)
 
 ### Job Title Drill Through
 
-![Job Title Drill Through](Screenshots/job-title-drillthrough.png.png)
+![Job Title Drill Through](Screenshots/job-title-drillthrough.png)
 
 ---
 
